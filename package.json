@@ -1,0 +1,12 @@
+{
+  "name": "jason-pinyin-planet",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "dev:voice": "node scripts/dev-voice.mjs",
+    "voice:server": "node scripts/dev-voice.mjs --server-only",
+    "audio:generate": "node scripts/generate-audio.mjs"
+  }
+}

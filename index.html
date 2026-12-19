@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7fc">
+  <title>拼音星球 · Jason 的冒险岛</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ctext y='32' font-size='34'%3E🪐%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="lessons.js"></script>
+  <script defer src="clips.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <button class="brand" data-go="home" aria-label="拼音星球首页">
+        <span class="logo"><i></i><b>✦</b></span>
+        <span>拼音星球<small>PINYIN PLANET</small></span>
+      </button>
+
+      <nav aria-label="主导航">
+        <button data-go="home"><i data-icon="planet"></i>冒险大厅</button>
+        <button data-go="songs"><i data-icon="music"></i>拼音儿歌</button>
+        <button data-go="stars"><i data-icon="star"></i>我的星星</button>
+      </nav>
+
+      <div class="profile">
+        <button id="voice-mode" class="voice-pill" hidden></button>
+        <button id="sound" class="sound" aria-label="关闭声音"></button>
+        <span class="divider"></span>
+        <span class="avatar"></span>
+        <b>Jason</b>
+      </div>
+    </div>
+  </header>
+
+  <main id="main"></main>
+  <dialog id="dialog" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
